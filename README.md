@@ -1,6 +1,6 @@
 # Quintile website
 
-The holding page for [Quintile](https://octile.org/): the logo, the colours and one line, on Quintile green.
+The holding page for [Quintile](https://quintile.app/): the logo, the colours and one line, on Quintile green.
 
 Plain static HTML with no build step and no third-party requests. Serve the repository root as it is (GitHub Pages, Cloudflare Pages, Netlify and Vercel all work).
 
